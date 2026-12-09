@@ -492,7 +492,7 @@ def record(SPLIT_LEN=5, recordingFolder='RecordedFiles/', DURATION: float = -1, 
             data = stream.read(CHUNK)
             frames.append(data)
             # data = np.fromstring(stream.read(CHUNK), dtype=np.int16)
-            # player.write(data, CHUNK)
+            #  player.write(data, CHUNK)
 
         print("* done recording")
         stream.stop_stream()
